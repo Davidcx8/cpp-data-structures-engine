@@ -1,0 +1,27 @@
+# Build artifacts
+*.exe
+*.o
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+
+# Directories
+.vscode/
+output/
+bin/
+obj/
+build/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+nul
+*.log
+
+# Data files (optional, remove if you want to track them)
+lista_compras.txt
+contactos.txt
+*.csv
+*.json
